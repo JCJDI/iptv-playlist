@@ -26,6 +26,7 @@ UPSTREAMS = [
     "https://iptv-org.github.io/iptv/categories/kids.m3u",
     "https://iptv-org.github.io/iptv/categories/music.m3u",
     "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+    "https://iptv.laobaitv.net/",
 ]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; playlist-updater/1.0)"}
 IP_RE = re.compile(r"^\d{1,3}(\.\d{1,3}){3}$")
@@ -53,7 +54,7 @@ def clean(url):
     if not url.startswith("http"):
         return False
     low = url.lower()
-    if "pl.tv" in low or "pldt" in low or "token=" in low or "auth=" in low:
+    if "pl.tv" in low or "pldt" in low or "token=" in low:
         return False
     return True
 

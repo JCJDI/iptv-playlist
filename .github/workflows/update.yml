@@ -1,7 +1,7 @@
 name: update playlist
 on:
   schedule:
-    - cron: "17 19 * * 0"   # 每周一凌晨 03:17（北京时间）自动检测换源
+    - cron: "17 19 * * *"   # 每天凌晨 03:17（北京时间）自动检测换源
   workflow_dispatch: {}
 permissions:
   contents: write

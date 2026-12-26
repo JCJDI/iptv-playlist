@@ -136,7 +136,7 @@ def main():
         out.append((extinf, new_url))
 
     with open("playlist.m3u", "w", encoding="utf-8") as f:
-        f.write('#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"\n')
+        f.write('#EXTM3U x-tvg-url="https://epg.laobaitv.net"\n')
         for extinf, url in out:
             f.write(extinf + "\n" + url + "\n")
 

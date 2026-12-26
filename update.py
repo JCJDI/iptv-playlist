@@ -71,6 +71,8 @@ def alive(url):
         return False
 
 SHARED_CDN = ("akamaized.net", "cloudfront.net")
+# geo-blocked abroad: keep out of direct list so they go via proxy fallback
+PROXY_HOSTS = ("cbsnews.com",)
 
 def rule_for(host):
     if host.endswith(SHARED_CDN):
@@ -86,7 +88,7 @@ def gen_rules(entries):
     rules = set()
     for extinf, url in entries:
         host = urlparse(url).hostname or ""
-        if host:
+        if host and not host.endswith(PROXY_HOSTS):
             rules.add(rule_for(host))
     with open("iptv.list", "w", encoding="utf-8") as f:
         f.write("\n".join(sorted(rules)) + "\n")

@@ -70,6 +70,44 @@ def alive(url):
     except Exception:
         return False
 
+SHARED_CDN = ("akamaized.net", "cloudfront.net")
+HK_HOSTS = ("hoy.tv", "rthktv31-live.akamaized.net", "rthktv32-live.akamaized.net")
+SG_HOSTS = ("d2e1asnsl7br7b.cloudfront.net", "getaj.net")
+DIRECT_GROUPS = ("03 ", "04 ")
+DIRECT_HOSTS = ("tdm.com.mo", "wanfudaluye.com", "wcetv.com", "cctvplus.com")
+
+def rule_for(host):
+    if host.endswith(SHARED_CDN):
+        return f"DOMAIN,{host}"
+    parts = host.split(".")
+    if len(parts) >= 3 and ".".join(parts[-2:]) in ("com.cn", "com.mo", "com.tw", "com.hk"):
+        suffix = ".".join(parts[-3:])
+    else:
+        suffix = ".".join(parts[-2:])
+    return f"DOMAIN-SUFFIX,{suffix}"
+
+def gen_rules(entries):
+    buckets = {"iptv-direct.list": set(), "iptv-hk.list": set(),
+               "iptv-sg.list": set(), "iptv-us.list": set()}
+    for extinf, url in entries:
+        host = urlparse(url).hostname or ""
+        if not host:
+            continue
+        m = re.search(r'group-title="([^"]*)"', extinf)
+        group = m.group(1) if m else ""
+        if host.endswith(HK_HOSTS):
+            bucket = "iptv-hk.list"
+        elif host.endswith(SG_HOSTS):
+            bucket = "iptv-sg.list"
+        elif group.startswith(DIRECT_GROUPS) or host.endswith(DIRECT_HOSTS):
+            bucket = "iptv-direct.list"
+        else:
+            bucket = "iptv-us.list"
+        buckets[bucket].add(rule_for(host))
+    for fname, rules in buckets.items():
+        with open(fname, "w", encoding="utf-8") as f:
+            f.write("\n".join(sorted(rules)) + "\n")
+
 def main():
     upstream = {}
     for src in UPSTREAMS:
@@ -119,6 +157,8 @@ def main():
         f.write("#EXTM3U\n")
         for extinf, url in out:
             f.write(extinf + "\n" + url + "\n")
+
+    gen_rules(out)
 
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     with open("report.md", "w", encoding="utf-8") as f:

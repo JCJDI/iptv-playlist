@@ -1,8 +1,6 @@
 DOMAIN,abc-news-dmd-streams-1.akamaized.net
 DOMAIN,abcnews-livestreams.akamaized.net
-DOMAIN,d29u7uq3k6xqk0.cloudfront.net
 DOMAIN,d2e1asnsl7br7b.cloudfront.net
-DOMAIN,d3svsvgc81yfe1.cloudfront.net
 DOMAIN,streamipcfapp.akamaized.net
 DOMAIN-SUFFIX,0472.org
 DOMAIN-SUFFIX,106.72
@@ -44,7 +42,6 @@ DOMAIN-SUFFIX,iybtv.cn
 DOMAIN-SUFFIX,jinchuanrmt.com
 DOMAIN-SUFFIX,jlntv.cn
 DOMAIN-SUFFIX,jrntv.com
-DOMAIN-SUFFIX,jwp.services
 DOMAIN-SUFFIX,jyrmt.cn
 DOMAIN-SUFFIX,kan0512.com
 DOMAIN-SUFFIX,kankanlive.com
@@ -70,7 +67,6 @@ DOMAIN-SUFFIX,sxmty.com
 DOMAIN-SUFFIX,vtibet.cn
 DOMAIN-SUFFIX,vzan.com
 DOMAIN-SUFFIX,wjyanghu.com
-DOMAIN-SUFFIX,wurl.tv
 DOMAIN-SUFFIX,ycrmt.cn
 DOMAIN-SUFFIX,yntv.net
 DOMAIN-SUFFIX,ysxtv.cn

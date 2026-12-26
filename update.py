@@ -27,6 +27,7 @@ UPSTREAMS = [
     "https://iptv-org.github.io/iptv/categories/music.m3u",
     "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
     "https://iptv.laobaitv.net/",
+    "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
 ]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; playlist-updater/1.0)"}
 IP_RE = re.compile(r"^\d{1,3}(\.\d{1,3}){3}$")

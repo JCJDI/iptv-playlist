@@ -3,7 +3,6 @@ DOMAIN,abcnews-livestreams.akamaized.net
 DOMAIN,d29u7uq3k6xqk0.cloudfront.net
 DOMAIN,d2e1asnsl7br7b.cloudfront.net
 DOMAIN,d3svsvgc81yfe1.cloudfront.net
-DOMAIN,hlspackager.akamaized.net
 DOMAIN,rbmn-live.akamaized.net
 DOMAIN,rthktv31-live.akamaized.net
 DOMAIN,rthktv32-live.akamaized.net
@@ -68,7 +67,6 @@ DOMAIN-SUFFIX,jyrmt.cn
 DOMAIN-SUFFIX,kan0512.com
 DOMAIN-SUFFIX,kankanlive.com
 DOMAIN-SUFFIX,liangtv.cn
-DOMAIN-SUFFIX,livecdn.io
 DOMAIN-SUFFIX,livehwc3.cn
 DOMAIN-SUFFIX,lxxcb.cn
 DOMAIN-SUFFIX,lzr.com.cn

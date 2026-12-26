@@ -25,6 +25,7 @@ UPSTREAMS = [
     "https://iptv-org.github.io/iptv/categories/movies.m3u",
     "https://iptv-org.github.io/iptv/categories/kids.m3u",
     "https://iptv-org.github.io/iptv/categories/music.m3u",
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
 ]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; playlist-updater/1.0)"}
 IP_RE = re.compile(r"^\d{1,3}(\.\d{1,3}){3}$")
@@ -50,9 +51,6 @@ def tvg_id(extinf):
 
 def clean(url):
     if not url.startswith("http"):
-        return False
-    host = urlparse(url).hostname or ""
-    if IP_RE.match(host):
         return False
     low = url.lower()
     if "pl.tv" in low or "pldt" in low or "token=" in low or "auth=" in low:
@@ -137,7 +135,7 @@ def main():
         out.append((extinf, new_url))
 
     with open("playlist.m3u", "w", encoding="utf-8") as f:
-        f.write("#EXTM3U\n")
+        f.write('#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"\n')
         for extinf, url in out:
             f.write(extinf + "\n" + url + "\n")
 

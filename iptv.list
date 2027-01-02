@@ -35,7 +35,6 @@ DOMAIN,radioitaliatv.akamaized.net
 DOMAIN,rfe-ingest.akamaized.net
 DOMAIN,rmtv.akamaized.net
 DOMAIN,sr-live-weigel1.akamaized.net
-DOMAIN,streamipcfapp.akamaized.net
 DOMAIN,vg-zeefta.akamaized.net
 DOMAIN,voa-ingest.akamaized.net
 DOMAIN,web-ndtv24x7-uk.akamaized.net
@@ -55,7 +54,6 @@ DOMAIN-SUFFIX,edgesuite.net
 DOMAIN-SUFFIX,getaj.net
 DOMAIN-SUFFIX,guzhenm.com
 DOMAIN-SUFFIX,gxlbamc.com
-DOMAIN-SUFFIX,gzstv.com
 DOMAIN-SUFFIX,gztv.com
 DOMAIN-SUFFIX,hebyun.com.cn
 DOMAIN-SUFFIX,hntv.tv
@@ -64,7 +62,6 @@ DOMAIN-SUFFIX,hugd.com
 DOMAIN-SUFFIX,iybtv.cn
 DOMAIN-SUFFIX,jinchuanrmt.com
 DOMAIN-SUFFIX,jlntv.cn
-DOMAIN-SUFFIX,jrntv.com
 DOMAIN-SUFFIX,kan0512.com
 DOMAIN-SUFFIX,kankanlive.com
 DOMAIN-SUFFIX,livehwc3.cn
@@ -82,9 +79,7 @@ DOMAIN-SUFFIX,qd.je
 DOMAIN-SUFFIX,quklive.com
 DOMAIN-SUFFIX,shaoxing.com.cn
 DOMAIN-SUFFIX,spccmc.com
-DOMAIN-SUFFIX,streamlock.net
 DOMAIN-SUFFIX,sun0769.com
-DOMAIN-SUFFIX,sxmty.com
 DOMAIN-SUFFIX,vtibet.cn
 DOMAIN-SUFFIX,vzan.com
 DOMAIN-SUFFIX,ycrmt.cn
@@ -98,6 +93,5 @@ IP-CIDR,112.27.5.218/32
 IP-CIDR,124.88.144.73/32
 IP-CIDR,139.203.180.9/32
 IP-CIDR,182.150.115.21/32
-IP-CIDR,59.175.226.142/32
 IP-CIDR,60.222.246.220/32
 IP-CIDR,94.130.33.171/32

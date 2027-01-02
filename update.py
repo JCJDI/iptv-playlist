@@ -88,6 +88,13 @@ PROXY_HOSTS = (
     "r.eu.cdn-redge.media",
     "sdn-global-live-streaming-packager-cache.3qsdn.com",
     "cdn.adultiptv.net",
+    "59ec5453559f0.streamlock.net",
+    "6478139b04f94cf6a3e52c06b84c8d48.mediatailor.us-east-2.amazonaws.com",
+    "edge13.vedge.infomaniak.com",
+    "linear-43.frequency.stream",
+    "linear-142.frequency.stream",
+    "stream-us-east-1.getpublica.com",
+    "fasterwebtv.com",
 )
 
 def rule_for(host):

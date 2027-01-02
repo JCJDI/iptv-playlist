@@ -88,7 +88,11 @@ def gen_rules(entries):
     rules = set()
     for extinf, url in entries:
         host = urlparse(url).hostname or ""
-        if host and ":" not in host and not IP_RE.match(host) and not host.endswith(PROXY_HOSTS):
+        if ":" in host:
+            rules.add(f"IP-CIDR6,{host}/128")
+        elif IP_RE.match(host):
+            rules.add(f"IP-CIDR,{host}/32")
+        elif host and not host.endswith(PROXY_HOSTS):
             rules.add(rule_for(host))
     with open("iptv.list", "w", encoding="utf-8") as f:
         f.write("\n".join(sorted(rules)) + "\n")

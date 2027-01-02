@@ -1,4 +1,6 @@
 DOMAIN,abc-news-dmd-streams-1.akamaized.net
+DOMAIN,amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv
+DOMAIN,amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv
 DOMAIN,d2e1asnsl7br7b.cloudfront.net
 DOMAIN,dqga3jatxofgx.cloudfront.net
 DOMAIN,streamipcfapp.akamaized.net
@@ -6,7 +8,6 @@ DOMAIN-SUFFIX,0472.org
 DOMAIN-SUFFIX,51kandianshi.com
 DOMAIN-SUFFIX,ah.cn
 DOMAIN-SUFFIX,ahbztv.com
-DOMAIN-SUFFIX,amagi.tv
 DOMAIN-SUFFIX,bestv.cn
 DOMAIN-SUFFIX,cctvplus.com
 DOMAIN-SUFFIX,cgtn.com

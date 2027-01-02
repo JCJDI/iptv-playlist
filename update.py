@@ -70,9 +70,24 @@ def alive(url):
     except Exception:
         return False
 
-SHARED_CDN = ("akamaized.net", "cloudfront.net")
+SHARED_CDN = ("akamaized.net", "cloudfront.net", "amagi.tv", "wurl.com")
 # geo-blocked abroad: keep out of direct list so they go via proxy fallback
-PROXY_HOSTS = ("cbsnews.com",)
+PROXY_HOSTS = (
+    "cbsnews.com",
+    "95cedebd.wurl.com",
+    "amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv",
+    "amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv",
+    "bein-xtra-bein.amagi.tv",
+    "cdn.pishow.tv",
+    "d1si3n1st4nkgb.cloudfront.net",
+    "eafbca58.wurl.com",
+    "enterbcef94b.airspace-cdn.cbsivideo.com",
+    "livestream.pbskids.org",
+    "lotus.stingray.com",
+    "n-5-1.eu.cdn-redge.media",
+    "r.eu.cdn-redge.media",
+    "sdn-global-live-streaming-packager-cache.3qsdn.com",
+)
 
 def rule_for(host):
     if host.endswith(SHARED_CDN):

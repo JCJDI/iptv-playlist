@@ -87,6 +87,7 @@ PROXY_HOSTS = (
     "n-5-1.eu.cdn-redge.media",
     "r.eu.cdn-redge.media",
     "sdn-global-live-streaming-packager-cache.3qsdn.com",
+    "cdn.adultiptv.net",
 )
 
 def rule_for(host):
